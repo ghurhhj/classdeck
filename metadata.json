@@ -1,0 +1,6 @@
+{
+  "name": "클래스덱 - 초고속 협업 암기카드",
+  "description": "수능·내신 대비 0ms 초고속 암기카드 및 실시간 학습 세트 공유 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
